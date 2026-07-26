@@ -25,7 +25,7 @@ export function AboutSection() {
             
             <div className="space-y-6 text-lg text-foreground/80 leading-relaxed mb-8">
               <p>
-                Women Ethnic by HARDEV nx is a premier B2B ethnic wear manufacturer based in the textile hub of Ahmedabad, Gujarat. We exclusively serve wholesale buyers — retailers, distributors, and resellers seeking authentic Indian craftsmanship at scale.
+                We Women Ethnic is a premier B2B ethnic wear manufacturer based in the textile hub of Ahmedabad, Gujarat. We exclusively serve wholesale buyers — retailers, distributors, and resellers seeking authentic Indian craftsmanship at scale.
               </p>
               
               <p>

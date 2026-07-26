@@ -1,6 +1,6 @@
 import { MessageCircle, Instagram } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import heroBgPath from '@assets/generated_images/hero-bg.jpg';
+import heroBgPath from '@/assets/generated_images/hero-bg.jpg';
 
 export function HeroSection() {
   const handleWhatsAppClick = () => {
@@ -31,8 +31,8 @@ export function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32 text-center">
         <div className="animate-fade-in-up">
           <h1 className="text-5xl sm:text-6xl lg:text-8xl font-bold text-foreground mb-6 tracking-tight">
-            Women Ethnic
-            <span className="block text-primary mt-2">by HARDEV nx</span>
+            We Women
+            <span className="block text-primary mt-2">Ethnic</span>
           </h1>
         </div>
 

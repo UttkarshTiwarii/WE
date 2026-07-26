@@ -1,9 +1,9 @@
-import kurtiSetsPath from '@assets/generated_images/kurti-sets.jpg';
-import bottomsPath from '@assets/generated_images/bottoms.jpg';
-import dupattaSetsPath from '@assets/generated_images/dupatta-sets.jpg';
-import threePiecePath from '@assets/generated_images/three-piece.jpg';
-import embroideredKurtisPath from '@assets/generated_images/embroidered-kurtis.jpg';
-import designerWearPath from '@assets/generated_images/designer-wear.jpg';
+import kurtiSetsPath from '@/assets/generated_images/kurti-sets.jpg';
+import bottomsPath from '@/assets/generated_images/bottoms.jpg';
+import dupattaSetsPath from '@/assets/generated_images/dupatta-sets.jpg';
+import threePiecePath from '@/assets/generated_images/three-piece.jpg';
+import embroideredKurtisPath from '@/assets/generated_images/embroidered-kurtis.jpg';
+import designerWearPath from '@/assets/generated_images/designer-wear.jpg';
 
 const collections = [
   {
@@ -87,7 +87,7 @@ export function CollectionsSection() {
                   <p className="text-sm text-muted-foreground mb-4 leading-relaxed">
                     {collection.description}
                   </p>
-                  
+
                   {/* Color dots */}
                   <div className="flex items-center gap-2">
                     <span className="text-xs text-muted-foreground uppercase tracking-wider">

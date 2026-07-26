@@ -140,7 +140,7 @@ export function Footer() {
         {/* Bottom */}
         <div className="pt-8 border-t border-border text-center space-y-2">
           <p className="text-sm text-muted-foreground">
-            {currentYear} Women Ethnic by HARDEV nx. Wholesale B2B Only.
+            {currentYear} We Women Ethnic. Wholesale B2B Only.
           </p>
           <p className="text-xs text-muted-foreground/60">
             Website Developed by{' '}
