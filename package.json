@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "@workspace/we-womenethnics",
   "version": "0.0.0",
   "private": true,
@@ -71,3 +72,10 @@
     "zod": "^4.0.14"
   }
 }
+=======
+  "name": "we-women-ethnics-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT"
+}
+>>>>>>> 61b4aa6 (first commit)
